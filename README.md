@@ -64,3 +64,18 @@ Dataset kecil; kelas neutral paling sulit dikenali; preprocessing belum menangan
 ## Penggunaan AI
 
 AI digunakan sebagai alat bantu menyusun kerangka notebook, laporan, dan draft kategori error. Kelompok bertanggung jawab atas kebenaran data, kode, hasil, dan isi laporan.
+
+## Milestone 2 (UAS, Pertemuan 9)
+
+| Berkas | Keterangan |
+|---|---|
+| `Laporan_Milestone2_Kelompok-Sinergi.pdf` | Laporan Milestone 2 |
+| `UAS_ML_Milestone2_NusaX_Sentiment.ipynb` | Implementasi model tambahan dan eksperimen komparatif |
+| `m2_perbandingan.csv` | Tabel perbandingan 14 konfigurasi |
+| `m2_stabilitas.csv`, `m2_skor_per_fold.csv`, `m2_per_kelas.csv` | Kestabilan, skor per fold, metrik per kelas |
+| `m2_konfigurasi.json` | Konfigurasi eksperimen |
+| `fig_f1.png`, `fig_cm.png` | Visualisasi evaluasi |
+
+Cara menjalankan: buka notebook Milestone 2 di Google Colab, pilih Runtime, lalu Restart and run all (butuh internet untuk mengunduh data). Versi library ada di `requirements.txt`.
+
+Rencana Pertemuan 10-14: analisis fitur (M3), representasi teks lanjutan (M4), diagnosis (M5), tuning dan model final (M6), finalisasi dan presentasi (M7).
