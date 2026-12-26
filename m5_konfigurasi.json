@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "prediksi": "out-of-fold StratifiedKFold 5",
+  "model": {
+    "F6+LR": "Pipeline(steps=[('v',\n                 FeatureUnion(transformer_list=[('word',\n                                                 TfidfVectorizer(preprocessor=<function tandai at 0x7fbbfafcb740>,\n                                                                 sublinear_tf=True)),\n                                                ('char',\n                                                 TfidfVectorizer(analyzer='char_wb',\n                                                                 ngram_range=(2,\n                                                                              5),\n                                                                 preprocessor=<function p_norm at 0x7fbbfafcb6a0>,\n                                                                 sublinear_tf=True))])),\n                ('c', LogisticRegression(max_iter=1000, random_state=42))])",
+    "BoW uni+bi+LR": "Pipeline(steps=[('v',\n                 CountVectorizer(ngram_range=(1, 2),\n                                 preprocessor=<function tandai at 0x7fbbfafcb740>)),\n                ('c', LogisticRegression(max_iter=1000, random_state=42))])"
+  },
+  "threshold": [
+    0.2,
+    0.4,
+    0.5,
+    0.6,
+    0.8
+  ],
+  "train_sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "seed_gangguan": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "food_regex": "\\b(?:makan|makanan|minuman|menu|rasa|rasanya|enak|harga|harganya|restoran|resto|warung|tempat|tempatnya|pelayan|pelayanan)\\b",
+  "sklearn": "1.6.1"
+}

@@ -1,0 +1,7 @@
+topik,kelas,n,error_F6+LR
+kuliner,negative,96,0.23958333333333334
+kuliner,neutral,18,0.7777777777777778
+kuliner,positive,205,0.07804878048780488
+non-kuliner,negative,134,0.1044776119402985
+non-kuliner,neutral,125,0.352
+non-kuliner,positive,22,0.6363636363636364

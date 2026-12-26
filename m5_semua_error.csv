@@ -1,0 +1,126 @@
+id,teks,asli,prediksi,keyakinan,jumlah_kata
+777,"Ya serba salah memang, macet mengeluh, tidak macet heran.",neutral,negative,0.8022102188814245,9
+842,Kerja dari pagi sampai pagi lagi itu cuma bakal menyiksa diri sendiri. Jadi tidak usah berlebihan kalau soal kerjaan.,neutral,negative,0.7991746514538186,19
+260,Saya sudah kirim email complaint karena telepon tidak masuk terus.,neutral,negative,0.764789758125361,10
+914,Aku tidak pernah menyesal mencintaimu.,positive,negative,0.7527419001186954,5
+257,"Ditunggu saja, pasti dikasih. Biasa maksimal seminggu kok",neutral,negative,0.74005865497907,8
+229,Ini adalah tempat makan untuk orang yang menunggu keluarganya yang sedang asyik berbelanja. Tetapi tidak untuk orang orang yang senang makanan yang enak. Di jakarta banyak sekali tempat makan yang jauh lebih enak dan harganya jauh lebih murah.,negative,positive,0.7276868999854968,38
+217,Roti bakar duti ini sudah ada sejak dulu di sini. Rotinya biasa saja sih. Hanya menu pilihannya buanyak banget. Apa saja ada. Sampe kadang bingung mau pilih yang isi apa. Ada jual bubur juga. Oke jugalah.,positive,negative,0.7191541183014946,36
+192,Memang harga tidak membohongi. Harga makanan dan minuman di sini memang mahal. Tetapi sesuai dengan rasa dan tempat yang diberikan.,neutral,positive,0.7110017353103534,20
+887,"Buat yang suka manis, coba nasi ayam jamurnya. Kalau tidak suka, coba pilih nasi ikan asin. Yang terkenal satenya, disajikan di atas piring panas. Pilihan lain yang banyak dipesan adalah tahu goreng.",neutral,positive,0.7070015037735636,32
+71,Yang benar-benar real tidak ada settingan,neutral,negative,0.6999383896128233,6
+883,Bakpao ini sudah terkenal dari zaman dulu namun sampai sekarang masih banyak digemari karena rasanya yang khas.,positive,negative,0.6879790487101739,17
+311,Dia ketahuan bikin indomie goreng jumbo padahal kan kalau 1 itu tidak kenyang.,neutral,negative,0.6852125563497501,13
+532,"Waktu saya ke restoran itu, pelayannya mendatangi saya dan bertanya untuk berapa orang.",neutral,negative,0.6807510435885009,13
+199,"Tempatnya bagus buat foto foto, dan sejuk lagi udaranya, tapi jangan coba coba makan di situ, sudah harganya mahal, tidak enak lagi, menyesal deh",negative,positive,0.6802286759506946,24
+184,"Tempatnya menarik, dengan konsep yang sangat pabrik. Sayangnya hampir seluruh menunya non halal.",neutral,positive,0.6762985422878829,13
+720,Tempat ini menyediakan meja kursi di dalam dan luar ruangan. Karena kita bawa keluarga kita pilih di luar ruangan. Yang kita pesan hanya sate kambing dan gule saja.,neutral,positive,0.6652038229386138,28
+924,Mi nya mirip banget dengan mi nursijan yang asli yang sekarang sudah tidak ada lagi karena kokinya sudah almarhum. Nasi gorengnya juga rekomendasi,positive,negative,0.6649368520039887,23
+54,"Saya datang ke maxi s resto bersama keluarga, ternyata di sana ada pesta pernikahan pesta ulang tahun sehingga tempat jadi penuh sekali. Pelayanannya jadi tidak baik. Seharusnya kalau tempat memang penuh, pihak resto memberitahukan kepada tamu sebelum tamu memarkirkan kendaraan saat itu hujan deras, jadi jarak tempat parkir ke resto lumayan jauh. Kalau perlu ditutup sementara selama pesta berlangsung.",positive,negative,0.6626295235116053,59
+384,"Tidak ada duanya deh, semoga awet devicenya.",positive,negative,0.6476177646604663,7
+637,"Parkiran sebenarnya luas, tapi karena pengunjung banyak, kami harus parkir di pinggir jalan. Namun petugas keamanan sangat helpul mengarahkan. Kesan tidak terlalu luas, selebar rumah tua standar, namun ternyata di dalam terdapat ruang yang luas. Terdapat kursi dan sofa berbagai jenis, hampir tidak sama semua, namun kesannya jadi menyenangkan untuk kumpul.",positive,negative,0.6447760091252817,51
+332,Tempat ini mengimingi makan steak dan daging dengan harga murah. Namun kenyataannya tidak murah jika dibandingkan dengan kualitas dagingnya yang tidak enak. Dagingnya keras dan rasanya hambar.,negative,positive,0.6403236726561964,27
+953,Tidak ada yang terlalu istimewa dari restoran yang menyajikan menu makanan khas sunda ini. Rasa beberapa makanan yang saya pesan sama saja dengan rasa rumah makan sunda lainnya. Tidak mampu menumbuhkan rasa nikmat yang kuat dan membuat saya terkesan secara mendalam. Hanya ayam goreng sambel penyet pesanan saya yang rasanya sedikit mendekati nikmat.,negative,positive,0.6297846131095629,53
+709,Ini kunjungan pertama kami ke restoran cabang utama. Sebelumnya kami sering pesan dari cabang yang lain. Karena kami sangka di sini suasana lebih bagus dan menu lebih banyak. Tetapi saya terkejut dengan sikap pelayan yang tidak ramah. Kami akan duduk di sofa luar atas saran pelayan wanita. Tetapi pelayan pria tidak mengizinkan dengan alasan malas membersihkan.,negative,positive,0.6284133984322592,56
+67,Tidak pernah bisa bicara kata-kata kasar ke pasangan walau tujuannya bercanda / memang lagi marah banget karena saking respeknya saya ke dia,positive,negative,0.6053054526287494,22
+339,"Menyesal nih gue kasih tahu loe, Farrel",negative,neutral,0.5984841005985918,7
+903,Disarankan jangan pergi ke sana ketika jam makan karena akan agak sulit untuk mencari tempat duduk.,neutral,negative,0.5875197016337618,16
+596,"Saya suka sekali makan di restoran ini, menu masakannya beragam, rasanya enak, harganya tidak terlalu mahal. ",positive,negative,0.5843655867125463,16
+798,Menu utama andalan mereka adalah ayam betutu yang dapat dipilih variasi rasanya mulai dari tidak pedas hingga sangat pedas. Selain ayam juga ada bebek betutu dengan variasi rasa yang sama.,neutral,positive,0.584247157142461,30
+57,Sudah lama saya ingin pergi jalan-jalan ke luar negeri,neutral,negative,0.5833305283399655,9
+234,"Berubah status jadi universitas, bsi gelar seminar motivasi",neutral,negative,0.5810579650726094,8
+186,"Kwetiauw goreng dan teh tarik menjadi pilihan makanan saya di sini, meskipun ada beberapa yang besan mi yamin, anda boleh coba juga nasi gorengnya",neutral,positive,0.5808326681645094,24
+564,"Saya ke sini bersama beberapa teman untuk makan siang. Akses jalan menuju lokasi kafe ini sangat sempit dan terjal, bahkan beberapa bagian rusak. Kami memesan beberapa menu makanan. Setelah menunggu cukup lama, ketika makanan datang rasa dan tampilannya mengecewakan. Ternyata rasanya juga mengecewakan.",negative,positive,0.5769862789607222,43
+829,"Aku pernah instal traveloka, tapi karena tidak terpakai akhirnya aku uninstal lagi",neutral,negative,0.5751127761414552,12
+889,"Sebenarnya agak lucu juga sih ke bandung, tapi kok makan pizza hut. Hanya karena lagi ingin pizza. Rasanya tidak berbeda dengan yang di Jakarta.",neutral,negative,0.5748792549264868,24
+308,"Pertama kali saya makan di resto ini, begitu masuk ke resto, hanya ada sepasang suami - istri sedang menikmati makan malam. Tempatnya begitu luas namun kosong pada hari minggu pada jam makan malam. Ini bukan pertanda baik bagi sebuah resto. Makanannya juga kurang enak, ikannya tidak segar karena sudah hambar. Sangat tidak terkesan dan tidak akan menyarankan resto ini kepada siapapun.",negative,positive,0.5740653882059029,61
+506,"Ingin bantu kasih hubungan infonya, tapi kuota internet saya terbatas.",neutral,negative,0.5727323061862303,10
+873,Belakangan ini sudah terjadi dua kali gempa di lombok.,neutral,negative,0.5723676950853274,9
+215,Traveloka dulu liburan kemudian wkwkwkwk dah seperti bintang iklan banget enggak seh kita:,neutral,negative,0.5717234772116131,13
+404,KIPP menerima banyak laporan terkait adanya pelanggaran pada pilkada 2018.,negative,neutral,0.5680213746792613,10
+340,"Resto dengan konsep saung2 yang terletak di dalam komplek perumahan. Makanan yang disajikan beragam mulai dari sundanese, makanan barat, dll. udara cukup dingin di malam hari atau ketika hujan jadi disarankan membawa jaket. Jalan antar saung menggunakan batu-batu sehingga kadang-kadang licin ketika hujan",neutral,positive,0.5588277058304955,43
+581,"Tak ada sunlight dan mama lemon, garnier men turbo oil control pun jadi buat cuci tangan setelah masak alias licin cuy setelah kena minyak.",neutral,negative,0.5562239552265433,24
+977,"Terima kasih bang atas apresiasinya. Semoga beliau segera menemui wakil kami, korban phk sepihak freeport. ",positive,neutral,0.5534888872934143,15
+270,"Makanan di sini cukup enak, tapi harganya cukup tinggi menurut saya. Kami mengambil pondokan di area seperti persawahan, saat makanan datang cukup banyak lalat. Sempat kesal sesaat karena permintaan lilin agak lambat direspons. Pelayan yang membawa makanan lama baru menanggapi pesanan, mungkin masih baru.",negative,positive,0.5534710132583033,44
+243,Menangkan hadiah keren cukup dengan mengikuti foto kontes baik untuk men di alfamart.,neutral,positive,0.5498001674122601,13
+471,"Kalau ada pulsa segudang, akan mengaktifkan wifi buat semua orang biar bisa internetan",positive,negative,0.5480296454861694,13
+286,Saya dan sodara istri saya sedang menghabiskan waktu di palembang. Saya mencari tempat makan dan bertemulah bakmi jogya. Setelah masuk terkejutlah karena saya harus mencari tempat duduk dan mencari tempat yang kosong saya terlantar selama 35 menit. Setelah memesan dengan menu mi godok. Lagi saya menunggunya sejam dan ini membuat saya hilang selera makan itu pun ditanyakan ke tukang masak.,negative,positive,0.5467900498416114,60
+236,"Rasanya lumayan. Sambelnya juga enak. Apalagi disajikan 3 macam model begitu. Terus banyak pilihan sih sebenarnya mau makan apa di sini. Mau gurame, mau kakap, bawal, kerang, cumi, udang. Macem-macem deh. Asal jangan pesan ikan kembung saja. Tidak ada di sini.",positive,negative,0.5423866705500223,41
+881,Baru pertama kali saya makan di warung ini. Bukan konsep kafe atau resto tapi tampil dengan warung makan yang menyajikan makanan tradisional.,neutral,positive,0.5370089369151395,22
+665,Sayang restorannya kotor. Lihat kecoa kecil di dekat piring-piring sayur bersih yang dipakai untuk menyajikan makanan. Dan ada kecoa kecil juga di tempat duduknya. Berharap kebersihan tempat diperbaiki.,negative,positive,0.5356046785786703,28
+568,"Semakin banyak tahu, semakin cemburu.",neutral,negative,0.5342066172143026,5
+925,"Roti Unyil, toko kue yang menyediakan berbagai macam roti / kue dengan ukuran kecil, sangat dikenal di Bogor dan Bandung.",neutral,positive,0.5331109070303537,20
+692,Kalau mau beli obat pergi saja ke kimia farma yang berada di ujung jalan itu,neutral,negative,0.5324773078263116,15
+954,"Isi pulsa via atm bca tadi jam 17.48 sampai sekarang belum masuk, boleh tolong dicek? Terima kasih",neutral,negative,0.5303667327018992,17
+467,Saya sekeluarga sedang cari tempat makan habis nonton. Kami bosan makan di resto / kafe di mal. Tiba-tiba terlihat resto di kanan jalan. Sudah lama kami tidak makan kari. Mampirlah kami ke resto yang tergolong kecil hanya 9 meja. Ternyata enak tempat dan makanannya.,positive,negative,0.5244672763904241,44
+555,"Memasuki resto sagoo kita disuguhi interior antik, pernak pernik jadul mengingatkan kita akan barang barang lama di dapur zaman dulu. Makanan yang ditawarkan juga khas peranakan zaman dulu, harga, dan rasa sebanding biasa-biasa saja alias standar tidak ada yang istimewa, penampilan ruang dan penyajian juga sangat biasa.",negative,positive,0.5214624287618669,47
+264,"Orang indonesia itu butuh pemimpin visioner bukan penghibur,",neutral,negative,0.5210688249288334,8
+228,"Saya makan pagi di restoran lantai 18 ini dan kebetulan saya mendapatkan tempat duduk di luar atau balkon. Bantalan tempat duduknya terlihat banyak noda kotoran. Angin sangat kencang bertiup sehingga makan pagi tidak nyaman. Saya sarankan apabila anda makan di restoran ini, pilih tempat duduk di dalam untuk kenyamanan.",negative,positive,0.5209719473736354,49
+595,Produksi lagi dong indomi goreng sate. Dicari-cari sudah tidak ada. Rasanya enak beda dngan rasa sate merk lain,positive,negative,0.5200514082472153,18
+523,"Rasa makanan tidak semewah harganya. Overpriced untuk pengunjung keluarga, grup teman atau bisnis.",negative,positive,0.5197764217743743,13
+789,"Kalau di sini dagingnya lebih enak, bumbunya sih lebih berasa yang di sana, harganya juga tidak beda jauh.",positive,negative,0.5194593525787542,18
+960,Buah mangga yang kemarin gue lihat di pohon kayaknya sudah dimakan sama kelelawar.,neutral,negative,0.5140314804927215,13
+861,"Katanya di sana akan dibangun transmart, di sebelah bangunan itu.",neutral,negative,0.5135474186701775,10
+694,Pernah dapat kerjaan desain di toko roti mulai jam 8 pagi mengerjakan sampai jam 6 besok paginya baru pulang dari toko roti itu.,negative,neutral,0.5131529821127133,23
+669,"Di restoran itu tersedia banyak pilihan makanan, mulai dari yang murah hingga yang mahal",neutral,positive,0.5082443665407802,14
+743,"Saya senang dengan aplikasi gojek, memudahkan dalam banyak aktivitas",positive,neutral,0.5017551022040467,9
+22,"Kami sekeluarga ke tempat ini karena hari sudah larut malam dan tidak ada resto lain yang buka. Ternyata jam 10 malam pun tempat ini masih macet, parkir penuh dan tempat duduk di dalam resto penuh. Petugas yang tampak kelelahan melayani dengan masam. Ampun. Akhirnya makanan kami bawa ke hotel.",negative,positive,0.4962739198511038,49
+495,Semoga bisa mendapatkan redmi 5a buat anak ku karena dia maunya redmi 5a kebetulan kemarin waktu ada flash sale redmi 5a sudah masuk ke keranjang belanjaan tapi saat proses pembayarannya gagal dan akhirnya tidak kebagian,neutral,negative,0.49456581339297967,35
+301,"Aslinya ini basa berada di jalan karapitan setahu saya, sekarang memenag sudah tersebar di beberapa tempat di bandung. Makanannya juga tidak hanya bakso, tetapi ada beberapa makanan tambahan yang lain. Untuk rasa juga tidak terlalu spesial. Untuk harga dengan ukuran harga bakso di bandung cukup mahal. Ditambah pelayannannya yang kurang bagus di ciwalk.",negative,positive,0.4921284421845461,53
+716,Akhirnya saya menemukan cara yang tepat untuk aktivasi paket roaming telkomsel,neutral,negative,0.4920153057595214,11
+55,"Saya dan keluarga mencoba bersantap di karamba resto karena sopir mobil sewa kami merekomendasikannya. Kami memang tiba di tempat agak malam sekitar pakai. 21 meskipun restoran belum tutup atau bersiap-siap akan tutup, namun beberapa menu telah habis. Bahkan ibu dan suami saya memesan nasi timbel yang sayur asemnya sudah habis dan diganti sup sayur oleh pihak resto. Tidak banyak pilihan yang bisa kami pilih. Kurang rekomendasi.",negative,positive,0.4917333786385984,66
+474,"Dulu restoran ini merupakan favorit saya karena harganya yang relatif dijangkau dan rasanya yang lumayan. Namun sekarang, sepertinya ada penurunan rasa dari makanannya sehingga tidak spesial lagi. Kadang-kadang kalau sedang penuh, kita harus reserved tempat dan juga yang agak mengganggu adalah pelayanannya akan menjadi lebih lambat.",negative,positive,0.4879579458896046,46
+922,Alternatif jasa bersih-bersih di jakarta. Aku udah nyobain. Sejauh ini hasilnya lebih oke dari yang lain,positive,negative,0.48787417471519223,16
+50,"Kami datang ke 18th restoran ini untuk merayakan wedding anniversary yang pertama. Kami memesan appetizer, course dan minum. Saat makanan datang, platinanya berkelas dan tidak asal-asalan, porsi yang semula kami rasa kurang banyak, pada akhirnya tidak bisa kami habiskan karena kekenyangan. Pelayanannya sempurna, kami bertemu dengan mbak isna, mulai dari awal kami masuk ke resto ini, kami langsung diberi meja.",positive,negative,0.4830140873623013,60
+330,Bosan dengan dunia ini yang penuh dengan kemunafikan,negative,positive,0.4814261253764725,8
+36,Pelayanan pt kami sangat memuaskan,positive,negative,0.48121205364423036,5
+540,Daripada ribut-ribut soal barang flash sale mending main poker online.,neutral,negative,0.47866561419140724,10
+139,"Kapal km fungka permata v terbakar, sedikitnya 13 tewas",neutral,negative,0.4773148728901571,9
+37,"Senin pagi gue diisi dengan kegiatan wawancara, sebelum jalan ke lokasi gue harus memesan gojek dan suasana masih hujan.",neutral,negative,0.47262354445735316,19
+838,Yang wajib banget dicoba di resto ini ada jus stroberi tanpa susu atau gula. Asli enak banget. Kayaknya 1 gelas saja kurang deh.,positive,negative,0.46980600766727393,23
+322,"Rasanya kurang enak. Untuk resto korea, rasanya tidak authentic. Tempatnya bagus, dekornya comfortable.",negative,positive,0.46660884376850714,13
+255,"Ayam gorengnya enak, terong gorengnya juga. Sayang mau coba jengkol gorengnya sudah habis. Oh ya jus kefonfongnya juga segar.",positive,negative,0.4631707429494238,19
+35,"Oh iya diketerangan kan note 3 pro, kok yang dikirim note 3 ya, kecewa juragan",negative,neutral,0.462730826965626,15
+882,"Tempat makan ini sebetulnya cukup menarik karena berbagai kuliner indonesia tersedia di tempat ini. Namun sayang, mungkin karena terlalu menarik, jadi jumlah pengunjung rasanya melebihi kapasitas tempat yang tersedia, jadi terkesan sesak",negative,positive,0.4624687745396574,32
+930,Hari ini mau belanja di toko itu supaya bisa dapatkan peralatan masak keren plus kesempatan liburan ke Belanda.,positive,neutral,0.4622346390316419,18
+167,Susah payah selfie demi si samsung galaxy. Yang penting usaha dan tetap bernyanyi,neutral,negative,0.4608389626990862,13
+53,India sedang membuat superbike listrik berkecepatan tinggi,neutral,negative,0.4606087883445302,7
+478,"Wifi di sini selalu eror, makanan dan minuman agak mahal, lumpiah goreng asin sekali, teh susu hanya sedikit enak, lama sekali untuk pesanan",negative,positive,0.4591363798284589,23
+999,"Hai ditha, kami informasikan bahwa pembayaran kamu telah masuk ke akun rekening kami namun pemesanan tidak berhasil.",neutral,negative,0.45869792795836206,17
+122,"Hai eviana, mohon maaf atas ketidaknyamanannya. Untuk kontak dari indosat dapat mengakses tautan ini: Silakan pengecekan ya. Terima kasih. Erf",neutral,negative,0.45533624654580945,20
+901,"Kuota jadi habis terkuras buat melihat foto-foto yang cuma bikin saya iri, makanan enak-enak yang bikin ngiler",negative,positive,0.4527055029660136,17
+144,"Waktu kami datang kami dalam daftar tunggu, walau banyak tersedia kursi kosong, mungkin beberapa tidak terpakai, namun staf tetap ramah walau ada beberapa pelanggan yang tidak senang dengan menunggu sambil melihat banyak kursi yang kosong. Order makanan di belakang restoran, dan menunya lumayan enak bagi kami. Ini kunjungan kedua kami, dan satu hal yang mengingatkan kami adalah penjual balon.",positive,negative,0.4515544848642496,59
+965,"Tolong bilang ke anggota dewan jangan lupa revisi perppu ormas dan ingatkan janjinya kalau perppu tidak direvisi, berbagai elemen masyarakat akan mengeluarkan sikap.",neutral,negative,0.45137677972329604,23
+448,"Padahal baru jam 4 sore di hari kamis. Saya dan teman saya mau coffe break. Saya lupa kami pesan minuman apa waktu itu, hanya yang saya ingat adalah pada saat pilih menu a, dibilang dengan pelayannya sudah habis. Lalu kami pilih menu b,. Eh sudah habis juga. Akhirnya terpaksa memilih menu lain. Cukup menyebalkan.",negative,positive,0.4499670564125953,54
+85,"Handphone saya lenovo, kecemplung di comberan pas 2 minggu baru beli, jatuh di aspal pas ngebut naik motor sampai isinya ke mana-mana, telepon genggam saya masih bertahan, mantap memang lenovo.",positive,negative,0.4476800544271519,30
+393,Mimpi disuruh mencari coklat sama gordon ramsay eh malah kecampur sama kuah indomie,neutral,negative,0.44662090378325847,13
+293,Maaf saya semalam dapat order dari regensi ke rs multazam pembayaran pakai gopay tapi tidak masuk ke deposit tolong dibantu,neutral,negative,0.4449126745169361,20
+6,"Saya dan isteri tergoda untuk mengunjungi restoran ini saat kami sekeluarga berkunjung ke pontianak minggu lalu, karena berdasarkan penilaian trip advisor abang kepiting merupakan restoran terpopuler di pontianak. Malam sekitar jam 7 saya dan isteri sudah sampai dan mendapati suasana restoran yang tidak terlalu ramai terisi sekitar 4 meja saja, karena kami hanya berdua ingin berbincang.",neutral,negative,0.444427018477674,56
+378,Tiket waterboom PIK jakarta dikabarkan naik,neutral,negative,0.441282037346692,6
+450,"Di tengah proses hukum, warga tamansari bandung hadapi tekanan penggusuran",negative,neutral,0.44088688688894623,10
+683,Tolonglah pihak telkomsel di revisi harga-harga paket internetnya harganya selangit.,negative,neutral,0.4398344974165206,10
+329,"Komentar pertama sudah pasti venue yang kece, pelayanan ramah sekali, dan untuk menu yang dipilih adalah ikan bakar dan sop buntutnya yang aku kasih nilai 4 tapi buat es buah itu aku kasih nilai 5 ya!",positive,negative,0.43801498402344624,36
+153,Bukan cuma bisnis keluarga. Tetapi menjaga kepentingan negara dan masyarakat tanpa membenturkannya dengan kepentingan global.,neutral,negative,0.4327794661462255,15
+97,"Cuma hitung jumlah tulisan v9 di gambar ini, kamu bisa dapat kejutan dari bhinneka!",neutral,negative,0.4313277361160548,14
+577,Restoran ini menyajikan masakan bali yang sarat modifikasi sehingga terkesan disesuaikan dengan lidah konsumen yang nota bene bukan orang bali. Tiga photo yang saya lampirkan itu adalah makanan yang kami pesan.,neutral,positive,0.4307534940570278,31
+501,"Semoga selalu setia menemani rakyat indonesia dari sabang - merauke, dari kota sampai pelosok desa.",neutral,negative,0.426684092861965,15
+187,"Ajak keluarga, kawan satu kantor, kawan jalan, pacar, kawan pacar, atau bahkan mantan pacar, buat suara award ini.",neutral,negative,0.4198544505466597,18
+730,"Eiger, itu barangnya bagus-bagus serius dah.",positive,negative,0.41706535254628735,6
+904,Dukungan untuk pembangunan terbatas. Ini status satu kampung aku yang merasa kecewa. ,negative,neutral,0.41229810251472393,12
+409,"Salah satu makanan favorit saya adalah tahu. Selain tidak terlalu mahal, makanan ini pun tergolong sehat. Tahu yun yi mudah di dapat di supermarket, sedangkan tahu yun sen mempunyai kreatifitas tersendiri dalam mengolah.",positive,negative,0.4072562104678174,33
+662,"Baik, terima kasih atas jawaban yang begitu lengkap dan jelas ya",positive,negative,0.40552506448949727,11
+225,Rizal ramli beberkan cara stabilkan harga beras,neutral,negative,0.4053223778133124,7
+43,Terdapat banyak taman kota di malang.,neutral,positive,0.40462186843184866,6
+536,Kali ini cukup belanja rp. 60 ribu di homecare alfamart bisa tebus minyak goreng cuma gopek,positive,neutral,0.4019208655835441,16
+533,Pssi punya rencana cadangan saat tunggu luis milla,neutral,negative,0.4006993856044772,8
+751,"Barangnya lumayan, cuma yang saya heran xiaomi redmi note 2 ini tombol onnya memang agak rusak? Terus baterai memang cepat low bat juragan?",negative,neutral,0.39751456250234984,23
+428,"Istri saya beli beberapa produk di toko yang sama, dan beratnya belum sampai 1 kilo, menggunakan pengiriman via gosend, dikenakan ongkir 2x, kurang ajar!",negative,neutral,0.39696387669066463,24
+317,Mau bikin postingan yang isinya mengedukasi customers gojek.,neutral,negative,0.39300747164989125,8
+574,"Dapatkan voucher pulsa rp 25.000, - untuk dua orang yang beruntung setiap harinya hanya dengan retweet bniquotes",neutral,negative,0.38920682807778434,17
+20,Percayakah masyarakat indonesia dengan karangan bapak polisi yang terhormat ini? Yang katanya sudah bertemu dengan pemotornya? Silakan anda nilai mengarang di bawah ini. Dapat nilai berapa?,negative,neutral,0.38890740995448353,26
+486,Keripik singkong itu makanan ringan terenak dan tepat buat menemani waktu tugas,positive,neutral,0.38252608458142884,12
+0,Maling yang sebenarnya sudah di pastikan bernama lulung,negative,neutral,0.37777413643296953,8
+473,Saatnya membuat karya visual 360 derajat dengan samsung! Ikuti langkah mudah di video ini.,neutral,negative,0.3716179464943538,14
+974,Kami juga sudah melakukan penghitungan dan ditemukan adanya kecurangan. Pasti ada sogokan supaya dia menang.,negative,neutral,0.37125732367987496,15
+362,"Inilah mitos yang membuat tahun baru menjadi seremonial dan artifisial, tanpa kedalaman makna",negative,neutral,0.3641366543880591,13
+773,"Langsung mual, mienya kelembekan, nunggunya lama, pelayannya cuek.",negative,neutral,0.3466377602405526,8

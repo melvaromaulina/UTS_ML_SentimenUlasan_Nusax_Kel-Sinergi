@@ -100,3 +100,13 @@ Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
 | `m4_*.csv`, `m4_konfigurasi.json`, `fig_m4_cm.png` | Bukti hasil eksperimen dan konfigurasi |
 
 Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
+
+## Milestone 5 (UAS, Pertemuan 12)
+
+| Berkas | Keterangan |
+|---|---|
+| `Laporan_Milestone5_Kelompok-Sinergi.pdf` | Laporan Milestone 5 |
+| `UAS_ML_Milestone5_Diagnostik.ipynb` | Error, segmen, threshold, kurva, learning curve, robustness |
+| `m5_*.csv`, `m5_konfigurasi.json`, `fig_m5_*.png` | Bukti hasil dan konfigurasi |
+
+Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
