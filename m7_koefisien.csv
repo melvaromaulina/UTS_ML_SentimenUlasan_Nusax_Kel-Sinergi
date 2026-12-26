@@ -1,0 +1,4 @@
+kelas,ngram_karakter_teratas
+negative,' tid' | 'tid' | 'dak ' | ' tida' | 'idak ' | 'dak' | 'tidak' | 'tida' | 'idak' | ' ti' | 'ida' | 'id'
+neutral,'di' | 'mi' | 'ke' | 'dapa' | 'dapat' | 'apat' | 'rd' | ' di' | 'ngi ' | 'lan ' | ' v' | 'teri'
+positive,'nak ' | 'nak' | ' enak' | ' ena' | ' en' | 'enak' | ' e' | 'enak ' | 'ena' | 'man' | 'as' | 'na'

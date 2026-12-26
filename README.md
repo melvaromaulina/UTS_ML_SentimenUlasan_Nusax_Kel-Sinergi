@@ -110,3 +110,15 @@ Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
 | `m5_*.csv`, `m5_konfigurasi.json`, `fig_m5_*.png` | Bukti hasil dan konfigurasi |
 
 Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
+
+## Milestone 6, 7, dan Presentasi Akhir (UAS, Pertemuan 13-14)
+
+| Berkas | Keterangan |
+|---|---|
+| `Laporan_Milestone6_Kelompok-Sinergi.pdf`, `UAS_ML_Milestone6_Tuning.ipynb` | Tuning dan pemilihan model |
+| `Laporan_Milestone7_Kelompok-Sinergi.pdf`, `UAS_ML_Milestone7_Final.ipynb` | Evaluasi akhir, interpretasi, robustness |
+| `Final_Presentation_Report_Kelompok-Sinergi.pdf`, `Presentasi_Kelompok-Sinergi.pptx` | Laporan presentasi dan slide |
+| `REPRODUCIBILITY.md`, `requirements.txt` | Lingkungan dan cara menjalankan ulang |
+| `m6_*`, `m7_*`, `fig_m6_*`, `fig_m7_*` | Hasil dan konfigurasi |
+
+**Model final:** TF-IDF n-gram karakter 2-5 + fitur panjang teks, Linear SVM (C=0.3, class_weight balanced). Test set: macro-F1 0.788, accuracy 0.795.

@@ -1,0 +1,9 @@
+id,teks,asli,prediksi,kata_paling_mendukung
+373,Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan keptingnya dan dikembalikan.,negative,negative,"mengecewakan (+0.25), tidak (+0.21), tapi (+0.06), saus (+0.02)"
+729,"Iya benar, dia sedang jaga warung.",neutral,neutral,"warung. (+0.14), dia (+0.11), benar, (+0.02), Iya (-0.03)"
+411,"Dekat dengan hotel saya menginap, hanya ditempuh jalan kaki, di sini banyak sekali pilihan makanannya, tempat yang luas, dan menyenangkan",positive,positive,"menyenangkan (+0.16), makanannya, (+0.16), tempat (+0.13), luas, (+0.13)"
+834,"Sore sahabat, saat ini sedang dilakukan pemeliharaan sehingga aplikasi tidak dapat diakses.",neutral,negative,"tidak (+0.27), pemeliharaan (+0.06), ini (+0.05), Sore (+0.04)"
+619,Memang lemah kita ini aku juga penakut sebenarnya,negative,neutral,"kita (+0.07), sebenarnya (+0.02), Memang (+0.01), lemah (-0.02)"
+874,"Terakhir ke hanamasa harganya 120 ribu / orang. Tapi puasnya lebih dari itu. Bisa ambil makanan sepuasnya, tapi rasa tidak mengecewakan, pintar-pintar kita saja meracik sendiri. Kalau penggemar daging sapi pasti suka ke sini",positive,negative,"mengecewakan, (+0.21), tidak (+0.18), saja (+0.11), orang. (+0.10)"
+254,"The peak berlokasi di dekat lembang, dataran tinggi di bandung yang sejuk dan lokasi yang sangat baik namun jalan untuk mencapai tempat ini sangat berkelok disertai tikungan tajam nan curam, tidak disarankan untuk berkendara saat hujan dan malam hari. Di the peak terdapat restoran dengan pemandangan kota bandung yang indah dari perbukitan, harga makanan yang sangat mahal dan sangat tidak sesuai.",negative,positive,"pemandangan (+0.12), tempat (+0.08), makanan (+0.08), baik (+0.05)"
+618,Saya kapok menggunakan jasa lion air,negative,neutral,"menggunakan (+0.05), lion (+0.01), Saya (-0.03), jasa (-0.05)"
