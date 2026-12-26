@@ -15,4 +15,4 @@ def panjang(s):
     return np.array([[len(clean_text(t).split()), len(t), t.count("!"), t.count("?")] for t in s], float)
 def word(pre=clean_text): return TfidfVectorizer(preprocessor=pre, sublinear_tf=True)
 def char(pre=clean_text): return TfidfVectorizer(preprocessor=pre, sublinear_tf=True, analyzer="char_wb", ngram_range=(2,5))
-def union(w=clean_text,c=clean_text): return FeatureUnion([("word",word(w)),("char",char(c))]
+def union(w=clean_text,c=clean_text): return FeatureUnion([("word",word(w)),("char",char(c))])
