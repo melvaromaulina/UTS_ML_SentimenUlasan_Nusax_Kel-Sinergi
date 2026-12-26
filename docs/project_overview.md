@@ -40,7 +40,7 @@ Di sisi lain, pendekatan classical machine learning—seperti Logistic Regressio
 SVM, dan Naive Bayes—masih relevan untuk analisis sentimen, terutama pada dataset 
 berukuran kecil hingga menengah. Pendekatan ini memiliki kelebihan berupa sederhana, cepat 
 dilatih, mudah ditafsirkan, dan dapat direproduksi. Meskipun deep learning menawarkan 
-performa tinggi, classical machine learning tetap menjadi baseline yang kuat dan sering kalicukup untuk kebutuhan praktis, terutama ketika sumber daya komputasi dan data terbatas. 
+performa tinggi, classical machine learning tetap menjadi baseline yang kuat dan sering kali cukup untuk kebutuhan praktis, terutama ketika sumber daya komputasi dan data terbatas. 
 
 Berdasarkan pertimbangan tersebut, proyek ini memilih pendekatan classical machine 
 learning untuk menganalisis sentimen ulasan berbahasa Indonesia pada dataset NusaX-Senti 
