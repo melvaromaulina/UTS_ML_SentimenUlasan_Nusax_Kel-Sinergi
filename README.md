@@ -79,3 +79,14 @@ AI digunakan sebagai alat bantu menyusun kerangka notebook, laporan, dan draft k
 Cara menjalankan: buka notebook Milestone 2 di Google Colab, pilih Runtime, lalu Restart and run all (butuh internet untuk mengunduh data). Versi library ada di `requirements.txt`.
 
 Rencana Pertemuan 10-14: analisis fitur (M3), representasi teks lanjutan (M4), diagnosis (M5), tuning dan model final (M6), finalisasi dan presentasi (M7).
+
+## Milestone 3 (UAS, Pertemuan 10)
+
+| Berkas | Keterangan |
+|---|---|
+| `Laporan_Milestone3_Kelompok-Sinergi.pdf` | Laporan Milestone 3 |
+| `UAS_ML_Milestone3_Feature_Analysis.ipynb` | Analisis fitur, feature engineering, dan feature selection |
+| `m3_*.csv`, `m3_konfigurasi.json` | Tabel hasil dan konfigurasi |
+| `fig_m3_analisis.png`, `fig_m3_hasil.png` | Visualisasi |
+
+Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.

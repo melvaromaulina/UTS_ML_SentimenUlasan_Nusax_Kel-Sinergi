@@ -1,0 +1,5 @@
+,jumlah_kata,jumlah_karakter,tanda_seru,tanda_tanya
+jumlah_kata,1.0,0.993,-0.011,0.006
+jumlah_karakter,0.993,1.0,-0.018,0.003
+tanda_seru,-0.011,-0.018,1.0,0.04
+tanda_tanya,0.006,0.003,0.04,1.0

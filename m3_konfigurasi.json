@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "validasi": [
+    "StratifiedKFold 5",
+    "RepeatedStratifiedKFold 5x5"
+  ],
+  "negasi": [
+    "belum",
+    "bukan",
+    "enggak",
+    "ga",
+    "gak",
+    "jangan",
+    "kurang",
+    "nggak",
+    "tak",
+    "tanpa",
+    "tidak"
+  ],
+  "slang": {
+    "gak": "tidak",
+    "ga": "tidak",
+    "nggak": "tidak",
+    "enggak": "tidak",
+    "gk": "tidak",
+    "tdk": "tidak",
+    "yg": "yang",
+    "dgn": "dengan",
+    "bgt": "banget",
+    "bngt": "banget",
+    "udah": "sudah",
+    "udh": "sudah",
+    "sdh": "sudah",
+    "blm": "belum",
+    "jg": "juga",
+    "aja": "saja",
+    "tp": "tapi",
+    "dr": "dari",
+    "krn": "karena",
+    "karna": "karena",
+    "bs": "bisa",
+    "utk": "untuk",
+    "sm": "sama",
+    "pake": "pakai",
+    "tpt": "tempat",
+    "bgs": "bagus"
+  },
+  "konfigurasi": [
+    "F0 word (baseline)",
+    "F1 char",
+    "F2 word+negasi",
+    "F3 char+panjang",
+    "F4 word+char",
+    "F5 word+char+negasi",
+    "F6 word+char+slang+negasi"
+  ],
+  "k_chi2": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    "all"
+  ],
+  "sklearn": "1.6.1"
+}
