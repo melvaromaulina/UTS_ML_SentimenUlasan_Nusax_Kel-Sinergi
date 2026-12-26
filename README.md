@@ -117,7 +117,7 @@ Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
 |---|---|
 | `Laporan_Milestone6_Kelompok-Sinergi.pdf`, `UAS_ML_Milestone6_Tuning.ipynb` | Tuning dan pemilihan model |
 | `Laporan_Milestone7_Kelompok-Sinergi.pdf`, `UAS_ML_Milestone7_Final.ipynb` | Evaluasi akhir, interpretasi, robustness |
-| `Final_Presentation_Report_Kelompok-Sinergi.pdf`, `Presentasi_Kelompok-Sinergi.pptx` | Laporan presentasi dan slide |
+| `reports/final_report/UAS_A14_KelompokSinergi.pdf` | Laporan presentasi |
 | `REPRODUCIBILITY.md`, `requirements.txt` | Lingkungan dan cara menjalankan ulang |
 | `m6_*`, `m7_*`, `fig_m6_*`, `fig_m7_*` | Hasil dan konfigurasi |
 
