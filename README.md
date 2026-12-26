@@ -1,10 +1,10 @@
-# Analisis Sentimen Ulasan Berbahasa Indonesia (NusaX-Senti) - UTS Milestone 1
+# Analisis Sentimen Ulasan Berbahasa Indonesia (NusaX-Senti)
 
 Proyek kelompok mata kuliah Machine Learning. Topik: text mining, klasifikasi sentimen tiga kelas (negative, neutral, positive) pada teks ulasan berbahasa Indonesia, memakai classical machine learning.
 
 - Kelompok: Sinergi
 - Anggota: Melva Romaulina Br Sitorus (231110028)
-            Hotnida Junita PAsaribu (221111292)
+            Hotnida Junita Pasaribu (221111292)
             Karin Kenisa Br Sitepu (231111550)
 - Project ID: A14
 
@@ -25,7 +25,7 @@ Berkas `requirements.txt`, `experiment_log.csv`, dan `error_analysis_sample_kate
 - Nama: NusaX-Senti, subset bahasa Indonesia (train 500, valid 100, test 400)
 - Sumber: https://github.com/IndoNLP/nusax/tree/main/datasets/sentiment (folder `indonesian`)
 - Referensi: Winata dkk. (2023), NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages, EACL 2023. https://arxiv.org/abs/2205.15960
-- Lisensi: CC BY-SA 4.0 ([ISI: konfirmasi pada repository sumber])
+- Lisensi: CC BY-SA 4.0
 - Data tidak disalin ke repository ini. Notebook mengunduh langsung dari URL mentah GitHub sehingga tidak perlu unggah data manual.
 
 ## Cara menjalankan ulang
