@@ -90,3 +90,13 @@ Rencana Pertemuan 10-14: analisis fitur (M3), representasi teks lanjutan (M4), d
 | `fig_m3_analisis.png`, `fig_m3_hasil.png` | Visualisasi |
 
 Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.
+
+## Milestone 4 (UAS, Pertemuan 11)
+
+| Berkas | Keterangan |
+|---|---|
+| `Laporan_Milestone4_Kelompok-Sinergi.pdf` | Laporan Milestone 4 |
+| `UAS_ML_Milestone4_Representasi_Teks.ipynb` | Preprocessing, BoW/TF-IDF, n-gram, negasi, OOV, perbandingan model |
+| `m4_*.csv`, `m4_konfigurasi.json`, `fig_m4_cm.png` | Bukti hasil eksperimen dan konfigurasi |
+
+Cara menjalankan: buka notebook di Google Colab lalu jalankan semua sel.

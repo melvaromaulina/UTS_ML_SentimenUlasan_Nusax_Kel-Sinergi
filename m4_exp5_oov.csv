@@ -1,0 +1,10 @@
+jenis,teks,OOV,fitur_kata_aktif,ngram_char_dikenal_%,BoW+MNB,D,F6+LR
+kata baru,Aplikasinya ngelag dan bikin gabut,"aplikasinya, ngelag, gabut",2,88,positive,negative,negative
+kata baru,Pelayanannya auto bikin healing,"auto, healing",2,90,positive,negative,negative
+slang,bagus banget,-,2,100,positive,positive,positive
+slang,zonk,zonk,0,36,negative,neutral,neutral
+slang,kecewa parah,-,2,100,negative,negative,negative
+typo,baguuus,baguuus,0,77,negative,neutral,neutral
+typo,mantapp,mantapp,0,85,negative,neutral,neutral
+variasi,tidak memuaskan,-,2,100,negative,negative,negative
+variasi,kurang memuaskan,-,2,100,negative,negative,negative

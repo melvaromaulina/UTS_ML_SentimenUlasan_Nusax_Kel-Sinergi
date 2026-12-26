@@ -1,0 +1,8 @@
+,Produk ini bagus,Produk ini tidak bagus,Produk ini tidak buruk,Produk ini lumayan,Produk ini kurang bagus,Produk ini lumayan bagus,"Produk ini bagus, tetapi pengirimannya lambat"
+A BoW uni + MNB,negative,negative,negative,negative,negative,positive,negative
+B TF-IDF uni + MNB,positive,negative,negative,negative,negative,positive,negative
+C TF-IDF uni+bi + MNB,positive,negative,negative,negative,negative,positive,negative
+D TF-IDF uni+bi + LinearSVC,negative,negative,negative,negative,negative,negative,negative
+Prev: F6 + LR (M3),negative,negative,negative,negative,negative,negative,negative
+Baru: F6 bigram + LR,negative,negative,negative,negative,negative,negative,negative
+Baru: BoW uni+bi + LR,negative,negative,negative,negative,negative,negative,negative

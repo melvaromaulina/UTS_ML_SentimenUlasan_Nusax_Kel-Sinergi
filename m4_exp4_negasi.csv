@@ -1,0 +1,5 @@
+kalimat,harapan,Unigram,prob_Unigram,Uni+Bigram,prob_Uni+Bigram
+Produk ini bagus,positive,positive,0.40 / 0.17 / 0.43,positive,0.40 / 0.19 / 0.41
+Produk ini tidak bagus,negative,negative,0.47 / 0.13 / 0.40,negative,0.47 / 0.16 / 0.37
+Produk ini tidak buruk,positive/neutral,negative,0.60 / 0.17 / 0.23,negative,0.54 / 0.18 / 0.29
+Produk ini lumayan,neutral,negative,0.45 / 0.19 / 0.36,negative,0.45 / 0.20 / 0.36
