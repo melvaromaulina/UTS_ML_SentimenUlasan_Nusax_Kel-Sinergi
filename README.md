@@ -44,7 +44,7 @@ Seed acak ditetapkan `SEED = 42` pada seluruh pembagian data dan model, sehingga
 - TF-IDF dipelajari di dalam scikit-learn Pipeline sehingga tidak terjadi data leakage.
 - Metrik utama: macro-F1. Metrik pendukung: accuracy, macro-precision, macro-recall, confusion matrix.
 
-## Ringkasan hasil awal
+## Ringkasan hasil awal (Milestone 1)
 
 Angka berikut berasal dari run notebook dengan seed 42 (macro-F1 rata-rata ± simpangan baku, Stratified 5-Fold pada dev 600).
 
@@ -57,7 +57,7 @@ Angka berikut berasal dari run notebook dengan seed 42 (macro-F1 rata-rata ± si
 
 Pada test set: baseline macro-F1 0.7353, Logistic Regression + char_2-5gram 0.7424. Selisih antar model masih lebih kecil daripada variasi antar-fold, sehingga belum ada model final. Tabel lengkap ada di laporan (Tabel 14 dan Tabel 25).
 
-## Keterbatasan
+## Keterbatasan (Milestone 1)
 
 Dataset kecil; kelas neutral paling sulit dikenali; preprocessing belum menangani slang dan negasi; tuning dan model final menjadi bagian tahap selanjutnya.
 
