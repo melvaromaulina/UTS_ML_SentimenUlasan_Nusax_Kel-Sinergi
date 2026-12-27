@@ -1,0 +1,72 @@
+{
+  "final": "char+panjang+SVM",
+  "params": {
+    "c__C": 0.3,
+    "c__class_weight": "balanced",
+    "v__char__ngram_range": [
+      2,
+      5
+    ]
+  },
+  "setara": [
+    "F6+LR",
+    "BoW uni+bi+LR",
+    "char+panjang+SVM"
+  ],
+  "tertinggi": "char+panjang+SVM",
+  "seed": 42,
+  "grid": {
+    "F6+LR": {
+      "c__C": [
+        "0.3",
+        "1",
+        "3",
+        "10",
+        "30"
+      ],
+      "c__class_weight": [
+        "None",
+        "balanced"
+      ],
+      "sel__k": [
+        "5000",
+        "all"
+      ]
+    },
+    "BoW uni+bi+LR": {
+      "c__C": [
+        "0.03",
+        "0.1",
+        "0.3",
+        "1",
+        "3"
+      ],
+      "c__class_weight": [
+        "None",
+        "balanced"
+      ],
+      "v__ngram_range": [
+        "(1, 1)",
+        "(1, 2)"
+      ]
+    },
+    "char+panjang+SVM": {
+      "c__C": [
+        "0.03",
+        "0.1",
+        "0.3",
+        "1",
+        "3"
+      ],
+      "c__class_weight": [
+        "None",
+        "balanced"
+      ],
+      "v__char__ngram_range": [
+        "(2, 4)",
+        "(2, 5)"
+      ]
+    }
+  },
+  "sklearn": "1.6.1"
+}
