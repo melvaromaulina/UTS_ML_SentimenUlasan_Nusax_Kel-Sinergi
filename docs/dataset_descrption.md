@@ -19,3 +19,14 @@ gabungan dari train dan valid. Dev set ini memiliki distribusi kelas: negative 2
 | positive | 227 | 37,8% |
 | Total | 600 | 100% |
 
+## 2.2 Analisis Distribusi Kelas
+
+Gambar 1 menampilkan distribusi kelas dan panjang teks pada dev set. Dari distribusi 
+tersebut terlihat bahwa neutral adalah kelas minoritas (23,8%) dan teksnya paling pendek. 
+Sebaliknya, teks positive cenderung paling panjang. Ketidakseimbangan kelas ini menjadi salah 
+satu tantangan utama dalam proyek, karena model cenderung bias ke kelas mayoritas jika tidak 
+ditangani dengan tepat. 
+
+![Distribusi kelas dan panjang teks](../results/figures/fig_distribusi_kelas.png)
+
+Gambar 1. Distribusi kelas dan panjang teks pada dev set
